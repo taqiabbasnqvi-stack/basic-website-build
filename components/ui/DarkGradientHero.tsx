@@ -217,7 +217,7 @@ export default function DarkGradientHero() {
 
                 {/* Top Navigation */}
                 <nav className="absolute top-0 left-0 w-full p-8 flex justify-between items-center opacity-60 mix-blend-screen pointer-events-auto">
-                    <div className="text-xl font-bold tracking-tighter">ASTRA.IO</div>
+                    <div className="text-xl font-bold tracking-tighter">CRAZYAHH.PK</div>
                     <div className="hidden md:flex gap-6 text-xs uppercase tracking-widest">
                         <a href="#" className="hover:text-cyan-400 transition-colors">Manifesto</a>
                         <a href="#" className="hover:text-cyan-400 transition-colors">Technology</a>
@@ -240,10 +240,10 @@ export default function DarkGradientHero() {
                         {/* Headline with Gradient Text */}
                         <h1 className="text-6xl md:text-8xl font-bold tracking-tighter leading-[0.9]">
                             <span className="block text-transparent bg-clip-text bg-gradient-to-b from-white to-white/40">
-                                DIGITAL
+                                WEBSITES
                             </span>
                             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-purple-300 to-white/50 blur-[1px] hover:blur-none transition-all duration-500">
-                                HORIZON
+                                THAT SELL
                             </span>
                         </h1>
 
