@@ -1,7 +1,7 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { DM_Sans, Outfit, Raleway, Space_Grotesk } from 'next/font/google'
-import { SiteFooter } from '@/components/site-footer'
+import { CurtainFooter } from '@/components/ui/curtain-footer'
 import { siteConfig } from '@/lib/site'
 import './globals.css'
 
@@ -37,7 +37,7 @@ export default function RootLayout({
     >
       <body className="flex min-h-screen flex-col bg-background font-sans text-foreground antialiased">
         <main className="flex-1">{children}</main>
-        <SiteFooter />
+        <CurtainFooter />
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
