@@ -218,10 +218,10 @@ export default function DarkGradientHero() {
                 {/* Top Navigation */}
                 <nav className="absolute top-0 left-0 w-full p-8 flex justify-between items-center opacity-60 mix-blend-screen pointer-events-auto">
                     <div className="text-xl font-bold tracking-tighter">CRAZYAHH.PK</div>
-                    <div className="hidden md:flex gap-6 text-xs uppercase tracking-widest">
+                    <div className="hidden md:flex gap-[22px] text-xs uppercase tracking-widest">
                         <a href="#" className="hover:text-cyan-400 transition-colors">Manifesto</a>
-                        <a href="#" className="hover:text-cyan-400 transition-colors">Technology</a>
-                        <a href="#" className="hover:text-cyan-400 transition-colors">Contact</a>
+                        <a href="#" className="hover:text-cyan-400 transition-colors">PROCESS</a>
+                        <a href="#" className="hover:text-cyan-400 transition-colors">PRICING</a>
                     </div>
                 </nav>
 
@@ -249,7 +249,7 @@ export default function DarkGradientHero() {
 
                         {/* Description */}
                         <p className="max-w-md text-white/50 text-sm md:text-base leading-relaxed">
-                            Navigate the void. Our generative engines power the next evolution of spatial interfaces. Interactive, immersive, and infinite.
+                            We design and launch fast, mobile-first business websites built to turn visitors into inquiries and paying clients—zero tech headaches, live in 7–10 days.
                         </p>
 
                         {/* Buttons */}
