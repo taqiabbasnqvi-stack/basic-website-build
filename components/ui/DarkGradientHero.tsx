@@ -220,8 +220,8 @@ export default function DarkGradientHero() {
                     <div className="text-xl font-bold tracking-tighter">CRAZYAHH.PK</div>
                     <div className="hidden md:flex gap-[22px] text-xs uppercase tracking-widest">
                         <a href="#" className="hover:text-cyan-400 transition-colors">Manifesto</a>
-                        <a href="#" className="hover:text-cyan-400 transition-colors">PROCESS</a>
-                        <a href="#" className="hover:text-cyan-400 transition-colors">PRICING</a>
+                        <a href="#" className="font-raleway hover:text-cyan-400 transition-colors">PROCESS</a>
+                        <a href="#" className="font-raleway hover:text-cyan-400 transition-colors">PRICING</a>
                     </div>
                 </nav>
 
@@ -234,7 +234,7 @@ export default function DarkGradientHero() {
 
                         {/* Tagline */}
                         <div className="px-4 py-1 rounded-full border border-white/10 bg-black/30 backdrop-blur-md text-xs uppercase tracking-[0.2em] text-cyan-200">
-                            System Neural Interface v2.0
+                            SEE YOUR SITE BEFORE PAYING
                         </div>
 
                         {/* Headline with Gradient Text */}

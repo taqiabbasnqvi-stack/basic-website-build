@@ -1,6 +1,6 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { DM_Sans, Space_Grotesk } from 'next/font/google'
+import { DM_Sans, Raleway, Space_Grotesk } from 'next/font/google'
 import { SiteFooter } from '@/components/site-footer'
 import { siteConfig } from '@/lib/site'
 import './globals.css'
@@ -10,6 +10,7 @@ const spaceGrotesk = Space_Grotesk({
   subsets: ['latin'],
   variable: '--font-space-grotesk',
 })
+const raleway = Raleway({ subsets: ['latin'], variable: '--font-raleway-var' })
 
 export const metadata: Metadata = {
   title: {
@@ -31,7 +32,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${dmSans.variable} ${spaceGrotesk.variable} bg-background`}
+      className={`${dmSans.variable} ${spaceGrotesk.variable} ${raleway.variable} bg-background`}
     >
       <body className="flex min-h-screen flex-col font-sans antialiased">
         <main className="flex-1">{children}</main>
