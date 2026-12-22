@@ -11,7 +11,7 @@ export default function HomePage() {
     <>
       <DarkGradientHero />
 
-      <div className="bg-black">
+      <div className="relative z-10">
       <HomePortfolio />
       <HomePricing />
       <Section

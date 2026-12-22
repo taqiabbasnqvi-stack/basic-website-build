@@ -204,12 +204,12 @@ export default function DarkGradientHero() {
     }, []);
 
     return (
-        <main className="relative w-full h-screen overflow-hidden bg-black text-white font-sans selection:bg-indigo-500 selection:text-white">
+        <main className="relative w-full h-screen text-white font-sans selection:bg-indigo-500 selection:text-white">
 
-            {/* WEBGL LAYER */}
+            {/* WEBGL LAYER - fixed so the light follows the whole page */}
             <div
                 ref={containerRef}
-                className="absolute inset-0 z-0"
+                className="fixed inset-0 z-0 pointer-events-none"
             />
 
             {/* UI LAYER - Glassmorphism & Depth */}
