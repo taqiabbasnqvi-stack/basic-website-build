@@ -234,7 +234,7 @@ export function CircularGallery({
       ref={rootRef}
       className={cn(
         "relative h-full w-full touch-none select-none overflow-hidden [perspective:1500px]",
-        "bg-[radial-gradient(circle_at_50%_42%,#f7f7f8,#e6e6e8)] dark:bg-[radial-gradient(circle_at_50%_42%,#17171a,#050505)]",
+        "bg-background",
         className,
       )}
       style={{ cursor: "grab" }}
