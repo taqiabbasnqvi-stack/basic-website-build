@@ -4,6 +4,7 @@ import { Section } from '@/components/section'
 import { FeatureCard } from '@/components/feature-card'
 import { CtaBanner } from '@/components/cta-banner'
 import { HomePricing } from '@/components/home-pricing'
+import { HomePortfolio } from '@/components/home-portfolio'
 
 export default function HomePage() {
   return (
@@ -11,6 +12,7 @@ export default function HomePage() {
       <DarkGradientHero />
 
       <div className="bg-black">
+      <HomePortfolio />
       <HomePricing />
       <Section
         eyebrow="What we do"
