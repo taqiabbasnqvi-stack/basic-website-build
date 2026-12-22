@@ -255,11 +255,11 @@ export default function DarkGradientHero() {
                         {/* Buttons */}
                         <div className="flex gap-4 pt-4 pointer-events-auto">
                             <button className="group relative px-8 py-3 bg-white text-black font-semibold rounded-full overflow-hidden">
-                                <div className="absolute inset-0 w-full h-full bg-cyan-400 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out"></div>
-                                <span className="relative z-10 group-hover:text-white transition-colors duration-300">Start Engine</span>
+                                <div className="absolute inset-0 w-full h-full bg-[#3b30bc] translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out"></div>
+                                <span className="relative z-10 font-outfit text-right group-hover:text-white transition-colors duration-300">Get A Free Preview</span>
                             </button>
                             <button className="px-8 py-3 rounded-full border border-white/20 text-white hover:bg-white/10 transition-colors backdrop-blur-md">
-                                Read Docs
+                                View Our Work
                             </button>
                         </div>
 
@@ -269,11 +269,10 @@ export default function DarkGradientHero() {
                 {/* Bottom Status */}
                 <div className="absolute bottom-8 w-full px-8 flex justify-between text-[10px] uppercase tracking-widest text-white/30 font-mono">
                     <div className="flex gap-4">
-                        <span>CPU: 12%</span>
-                        <span>GPU: Optimized</span>
+                        <span>MOBILE-READY • FAST LOAD</span>
                     </div>
                     <div>
-                        <span>Scroll for parallax</span>
+                        <span>SCROLL TO SEE WORK ↓</span>
                     </div>
                 </div>
 
