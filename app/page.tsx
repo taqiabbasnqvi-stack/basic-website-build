@@ -1,49 +1,28 @@
-import { Compass, Gauge, PenTool } from 'lucide-react'
 import DarkGradientHero from '@/components/ui/DarkGradientHero'
-import { Section } from '@/components/section'
-import { FeatureCard } from '@/components/feature-card'
-import { CtaBanner } from '@/components/cta-banner'
 import { HomePricing } from '@/components/home-pricing'
 import { HomePortfolio } from '@/components/home-portfolio'
+import { HomeServices, HomeCta } from '@/components/home-services'
 
 export default function HomePage() {
   return (
     <>
       <DarkGradientHero />
 
-      <div className="bg-black">
-      <HomePortfolio />
-      <HomePricing />
-      <Section
-        eyebrow="What we do"
-        title="Three things, done carefully"
-        description="Replace these with your own services. Each card is a reusable FeatureCard component."
-      >
-        <div className="grid gap-5 md:grid-cols-3">
-          <FeatureCard
-            icon={Compass}
-            title="Strategy"
-            description="We start by understanding your audience and goals so every page has a clear job."
-          />
-          <FeatureCard
-            icon={PenTool}
-            title="Design"
-            description="Clean, accessible interfaces that feel considered rather than templated."
-          />
-          <FeatureCard
-            icon={Gauge}
-            title="Development"
-            description="Fast, maintainable sites built on modern tooling that is easy to extend."
-          />
+      <div className="relative -mt-40 overflow-hidden bg-black">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 top-0 h-[900px] bg-[radial-gradient(ellipse_70%_50%_at_50%_0%,rgba(76,29,149,0.35),transparent_70%)]"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-[900px] bg-[radial-gradient(ellipse_70%_50%_at_50%_100%,rgba(0,102,230,0.18),transparent_70%)]"
+        />
+        <div className="relative pt-40">
+          <HomePortfolio />
+          <HomePricing />
+          <HomeServices />
+          <HomeCta />
         </div>
-      </Section>
-
-      <CtaBanner
-        title="Have something in mind?"
-        description="Tell us what you are building and we will help you shape it."
-        label="Get in touch"
-        href="/contact"
-      />
       </div>
     </>
   )

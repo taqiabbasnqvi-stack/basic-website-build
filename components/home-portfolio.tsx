@@ -4,7 +4,7 @@ const images = [1, 2, 3, 4, 5, 6].map((n) => `/portfolio/work-${n}.png`);
 
 export function HomePortfolio() {
   return (
-    <section id="work" className="bg-black px-6 pt-20 text-center">
+    <section id="work" className="px-6 pt-10 text-center">
       <p className="text-xs uppercase tracking-widest text-cyan-400">Portfolio</p>
       <h2 className="mt-3 text-balance text-3xl font-bold tracking-tight text-white sm:text-4xl">
         Websites we have built
