@@ -279,7 +279,7 @@ export default function DarkGradientHero() {
             </div>
 
             {/* Decorative Vignette Overlay (CSS) */}
-            <div className="absolute inset-0 pointer-events-none z-20 bg-radial-gradient-center from-transparent to-black/80"></div>
+            <div className="fixed inset-0 pointer-events-none z-[1] bg-radial-gradient-center from-transparent to-black/80"></div>
 
         </main>
     );
