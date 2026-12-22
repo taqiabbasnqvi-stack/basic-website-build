@@ -1,7 +1,6 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { DM_Sans, Space_Grotesk } from 'next/font/google'
-import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { siteConfig } from '@/lib/site'
 import './globals.css'
@@ -35,7 +34,6 @@ export default function RootLayout({
       className={`${dmSans.variable} ${spaceGrotesk.variable} bg-background`}
     >
       <body className="flex min-h-screen flex-col font-sans antialiased">
-        <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />
         {process.env.NODE_ENV === 'production' && <Analytics />}
