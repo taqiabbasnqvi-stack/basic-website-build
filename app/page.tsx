@@ -3,6 +3,7 @@ import DarkGradientHero from '@/components/ui/DarkGradientHero'
 import { Section } from '@/components/section'
 import { FeatureCard } from '@/components/feature-card'
 import { CtaBanner } from '@/components/cta-banner'
+import { HomePricing } from '@/components/home-pricing'
 
 export default function HomePage() {
   return (
@@ -10,6 +11,7 @@ export default function HomePage() {
       <DarkGradientHero />
 
       <div className="bg-black">
+      <HomePricing />
       <Section
         eyebrow="What we do"
         title="Three things, done carefully"
