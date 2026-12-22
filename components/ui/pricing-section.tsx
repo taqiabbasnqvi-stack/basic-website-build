@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import { AnimatePresence, MotionConfig, motion, type Transition } from "framer-motion";
+import { CreepyButton } from "@/components/ui/creepy-button";
 import {
   Bell,
   ChartBar,
@@ -564,26 +565,22 @@ function Price({
 }
 
 function PlanCta({ plan }: { plan: PricingPlan }) {
-  const className = cx(
-    "mt-8 inline-flex h-[38px] w-full items-center justify-center whitespace-nowrap rounded-md px-3 text-sm font-medium outline-none transition-[filter,transform] duration-150 hover:brightness-110 active:scale-[0.98] @[36rem]:mt-6 @[36rem]:text-xs @4xl:mt-8 @4xl:text-sm",
-    "focus-visible:ring-2 focus-visible:ring-zinc-400 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-white/50 dark:focus-visible:ring-offset-[#1c1c1e]",
-    plan.featured
-      ? "bg-zinc-900 text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.15),0_2px_6px_rgba(0,0,0,0.2)] dark:bg-[linear-gradient(180deg,#f7f7f7_0%,#e9e9e9_55%,#cdcdcd_100%)] dark:text-[#111] dark:shadow-[inset_0_1px_0_#fff,inset_0_-1px_0_rgba(0,0,0,0.12),0_4px_16px_-6px_rgba(255,255,255,0.3)] dark:hover:brightness-105"
-      : "border border-zinc-200 bg-zinc-50 text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.05)] dark:border-white/[0.07] dark:bg-[linear-gradient(180deg,#373739,#313133)] dark:text-[#f4f4f5] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_1px_3px_rgba(0,0,0,0.45)]",
-  );
+  const buttonClassName =
+    "mt-8 w-full whitespace-nowrap text-sm font-semibold @[36rem]:mt-6 @[36rem]:text-xs @4xl:mt-8 @4xl:text-sm";
 
-  if (plan.cta.href) {
-    return (
-      <a href={plan.cta.href} onClick={plan.cta.onClick} className={className}>
-        {plan.cta.label}
-      </a>
-    );
-  }
+  const coverClassName = plan.featured
+    ? "bg-[linear-gradient(90deg,#67e8f9_0%,#60a5fa_50%,#8b5cf6_100%)] shadow-[inset_0_0_0_0.125em_rgba(11,7,32,0.9),inset_0_1px_0_rgba(255,255,255,0.45),0_4px_20px_-4px_rgba(139,92,246,0.8)]"
+    : "bg-[linear-gradient(180deg,#3b3b46_0%,#2a2a33_100%)] text-[#f4f4f5] shadow-[inset_0_0_0_0.125em_rgba(11,7,32,0.95),inset_0_1px_0_rgba(103,232,249,0.18),0_2px_10px_-4px_rgba(0,0,0,0.7)]";
 
   return (
-    <button type="button" onClick={plan.cta.onClick} className={className}>
+    <CreepyButton
+      href={plan.cta.href}
+      onClick={plan.cta.onClick}
+      className={buttonClassName}
+      coverClassName={coverClassName}
+    >
       {plan.cta.label}
-    </button>
+    </CreepyButton>
   );
 }
 
