@@ -9,6 +9,7 @@ export default function HomePage() {
     <>
       <DarkGradientHero />
 
+      <div className="bg-black">
       <Section
         eyebrow="What we do"
         title="Three things, done carefully"
@@ -39,6 +40,7 @@ export default function HomePage() {
         label="Get in touch"
         href="/contact"
       />
+      </div>
     </>
   )
 }
