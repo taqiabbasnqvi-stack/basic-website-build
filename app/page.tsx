@@ -10,7 +10,14 @@ import { siteConfig } from '@/lib/site'
 export default function HomePage() {
   return (
     <>
-      <div className="mx-auto max-w-5xl px-6 pt-20 pb-12 sm:pt-28">
+      <div
+        className="mx-auto max-w-5xl px-6 pt-20 pb-12 sm:pt-28"
+        style={{
+          backgroundColor: 'transparent',
+          backgroundImage:
+            'linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, #ffffff 100%)',
+        }}
+      >
         <p className="mb-4 text-sm font-medium text-primary">
           {siteConfig.name}
         </p>
