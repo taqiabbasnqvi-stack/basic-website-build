@@ -69,7 +69,7 @@ export function HomePricing() {
   return (
     <PricingSection
       id="pricing"
-      className="!bg-transparent"
+      className="!bg-black"
       badge="Pricing"
       title="Websites that sell"
       description="Simple, upfront pricing. See your site before you pay, and go live in 7-10 days."

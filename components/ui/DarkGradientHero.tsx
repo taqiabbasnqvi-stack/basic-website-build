@@ -219,9 +219,9 @@ export default function DarkGradientHero() {
                 <nav className="absolute top-0 left-0 w-full p-8 flex justify-between items-center opacity-60 mix-blend-screen pointer-events-auto">
                     <div className="text-xl font-bold tracking-tighter">CRAZYAHH.PK</div>
                     <div className="hidden md:flex gap-[22px] text-xs uppercase tracking-widest">
-                        <a href="#work" className="hover:text-cyan-400 transition-colors">Manifesto</a>
-                        <a href="#process" className="font-raleway hover:text-cyan-400 transition-colors">PROCESS</a>
-                        <a href="#pricing" className="font-raleway hover:text-cyan-400 transition-colors">PRICING</a>
+                        <a href="#" className="hover:text-cyan-400 transition-colors">Manifesto</a>
+                        <a href="#" className="font-raleway hover:text-cyan-400 transition-colors">PROCESS</a>
+                        <a href="#" className="font-raleway hover:text-cyan-400 transition-colors">PRICING</a>
                     </div>
                 </nav>
 
@@ -254,13 +254,13 @@ export default function DarkGradientHero() {
 
                         {/* Buttons */}
                         <div className="flex gap-4 pt-4 pointer-events-auto">
-                            <a href="/contact" className="group relative px-8 py-3 bg-white text-black font-semibold rounded-full overflow-hidden">
+                            <button className="group relative px-8 py-3 bg-white text-black font-semibold rounded-full overflow-hidden">
                                 <div className="absolute inset-0 w-full h-full bg-[#3b30bc] translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out"></div>
                                 <span className="relative z-10 font-outfit text-right group-hover:text-white transition-colors duration-300">Get A Free Preview</span>
-                            </a>
-                            <a href="#work" className="px-8 py-3 rounded-full border border-white/20 text-white hover:bg-white/10 transition-colors backdrop-blur-md">
+                            </button>
+                            <button className="px-8 py-3 rounded-full border border-white/20 text-white hover:bg-white/10 transition-colors backdrop-blur-md">
                                 View Our Work
-                            </a>
+                            </button>
                         </div>
 
                     </div>
@@ -277,8 +277,6 @@ export default function DarkGradientHero() {
                 </div>
 
             </div>
-
-            <div className="absolute inset-x-0 bottom-0 z-20 h-48 pointer-events-none bg-gradient-to-b from-transparent to-black"></div>
 
             {/* Decorative Vignette Overlay (CSS) */}
             <div className="absolute inset-0 pointer-events-none z-20 bg-radial-gradient-center from-transparent to-black/80"></div>
