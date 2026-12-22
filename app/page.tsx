@@ -1,50 +1,13 @@
-import Link from 'next/link'
 import { Compass, Gauge, PenTool } from 'lucide-react'
-import { buttonVariants } from '@/components/ui/button'
-import { cn } from '@/lib/utils'
+import DarkGradientHero from '@/components/ui/DarkGradientHero'
 import { Section } from '@/components/section'
 import { FeatureCard } from '@/components/feature-card'
 import { CtaBanner } from '@/components/cta-banner'
-import { siteConfig } from '@/lib/site'
 
 export default function HomePage() {
   return (
     <>
-      <div
-        className="mx-auto max-w-5xl px-6 pt-20 pb-12 sm:pt-28"
-        style={{
-          backgroundColor: 'transparent',
-          backgroundImage:
-            'linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, #ffffff 100%)',
-        }}
-      >
-        <p className="mb-4 text-sm font-medium text-primary">
-          {siteConfig.name}
-        </p>
-        <h1 className="max-w-3xl font-heading text-5xl font-semibold tracking-tight text-balance sm:text-6xl">
-          {siteConfig.tagline}.
-        </h1>
-        <p className="mt-6 max-w-xl text-lg leading-relaxed text-pretty text-muted-foreground">
-          {siteConfig.description}
-        </p>
-        <div className="mt-8 flex flex-wrap gap-3">
-          <Link
-            href="/contact"
-            className={cn(buttonVariants(), 'h-11 px-5 text-base')}
-          >
-            Start a project
-          </Link>
-          <Link
-            href="/about"
-            className={cn(
-              buttonVariants({ variant: 'outline' }),
-              'h-11 px-5 text-base',
-            )}
-          >
-            About us
-          </Link>
-        </div>
-      </div>
+      <DarkGradientHero />
 
       <Section
         eyebrow="What we do"
