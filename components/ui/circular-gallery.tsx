@@ -281,11 +281,6 @@ export function CircularGallery({
         })}
       </div>
 
-      {/* Edge vignette so the ring fades softly at the periphery */}
-      <div
-        aria-hidden
-        className="pointer-events-none absolute inset-0 z-20 bg-[radial-gradient(circle_at_50%_45%,transparent_60%,rgba(240,240,242,0.6))] dark:bg-[radial-gradient(circle_at_50%_45%,transparent_60%,rgba(5,5,5,0.55))]"
-      />
     </div>
   );
 }
